@@ -11,7 +11,7 @@
     * ANDROID_HOME
 * iOS app
   * XCode
-  * Xcode Command Line Tools
+  * XCode Command Line Tools
 * [VS Code](https://code.visualstudio.com/)
 * [Flutter](https://flutter.dev/)
 
