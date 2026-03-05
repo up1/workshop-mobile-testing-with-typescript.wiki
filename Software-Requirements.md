@@ -4,6 +4,16 @@
   * [Appium server](https://appium.io/)
   * [Appium Inspector](https://github.com/appium/appium-inspector)
   * Appium doctor
+* Android app
+  * [Android Studio](https://developer.android.com/studio)
+  * config environment variables
+    * JAVA_HOME
+    * ANDROID_HOME
+* iOS app
+  * XCode
+  * Xcode Command Line Tools
+* [VS Code](https://code.visualstudio.com/)
+* [Flutter](https://flutter.dev/)
 
 ## Install appium server
 ```
@@ -68,4 +78,19 @@ info AppiumDoctor ###
 info AppiumDoctor 
 info AppiumDoctor Bye! Run appium-doctor again when all manual fixes have been applied!
 info AppiumDoctor
+```
+
+## Check flutter doctor
+```
+$flutter doctor
+
+Doctor summary (to see all details, run flutter doctor -v):
+[✓] Flutter (Channel stable, 3.41.3, on macOS 26.2 25C56 darwin-arm64, locale en-TH)
+[✓] Android toolchain - develop for Android devices (Android SDK version 36.1.0)
+[✓] Xcode - develop for iOS and macOS (Xcode 26.2)
+[✓] Chrome - develop for the web
+[✓] Connected device (3 available)
+[✓] Network resources
+
+• No issues found!
 ```
