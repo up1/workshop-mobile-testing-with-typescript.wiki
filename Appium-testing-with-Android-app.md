@@ -21,7 +21,7 @@ $adb devices
 List of devices attached
 emulator-5554	device
 
-$adb install  build/app/outputs/flutter-apk/app-release.apk
+$adb install -r build/app/outputs/flutter-apk/app-release.apk
 ```
 
 ## Step 2 :: Start appium server
