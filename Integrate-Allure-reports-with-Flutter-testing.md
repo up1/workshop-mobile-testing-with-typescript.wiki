@@ -27,3 +27,15 @@ TestReporter create() {
 }
 
 ```
+
+## Step 4: Run Your Tests
+```
+$flutter test
+$dart run test_reporter -- flutter test
+```
+
+## Step 5: Generate and View the Allure Report 
+```
+$allure generate allure-results --clean -o allure-report
+$allure serve allure-results/
+```
