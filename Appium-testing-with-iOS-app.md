@@ -77,8 +77,11 @@ Configuration with package name
   "appium:deviceName": "iPhone 17",
   "appium:platformVersion": "26.2",
   "appium:automationName": "XCUITest",
-  "appium:bundleId": "io.flutter.flutter.app",
+  "appium:bundleId": "com.example.ui",
   "appium:connectionRetryTimeout": 60000,
   "appium:noReset": true
 }
 ```
+
+Find appium:bundleId of Flutter app
+* Find value of `PRODUCT_BUNDLE_IDENTIFIER` in file `ios/Runner.xcodeproj/project.pbxproj`
