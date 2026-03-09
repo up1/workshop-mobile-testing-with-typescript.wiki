@@ -7,8 +7,12 @@
 ## Step 1 :: Run flutter app to iOS Simulator
 ```
 $flutter doctor
+
+$flutter devices
+$flutter emulators
+
+$flutter run -d <deviceID>
 $flutter run
-$flutter build ios
 
 ```
 
