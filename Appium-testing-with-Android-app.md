@@ -1,7 +1,7 @@
 # Appium testing with Android app
 * [Android Studio](https://developer.android.com/studio)
   * ANDROID_HOME and JAVA_HOME
-* [Appium](https://appium.io/)
+* [Appium](https://github.com/appium/appium)
 
 
 ## Step 1 :: Build APK file from flutter project and install
@@ -21,4 +21,29 @@ List of devices attached
 emulator-5554	device
 
 $adb install  build/app/outputs/flutter-apk/app-release.apk
+```
+
+## Step 2 :: Start appium server
+* [NodeJS](https://nodejs.org/en)
+```
+$npm install -g appium
+
+$appium version
+
+```
+
+Check drivers list
+* [UIAutomator for Android app](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/)
+```
+$appium driver list
+✔ Listing available drivers
+- xcuitest@4.35.0 [installed (npm)]
+- flutter@2.9.2 [installed (npm)]
+- uiautomator2@3.10.0 [installed (npm)]
+- espresso@4.0.0 [installed (npm)]
+```
+
+Start Appium server
+```
+$appium
 ```
