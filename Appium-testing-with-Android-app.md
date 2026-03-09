@@ -87,3 +87,6 @@ Configuration with package name
   "appium:deviceName": "emulator-5554"
 }
 ```
+
+Configuration with APK file
+* appium:app
