@@ -31,7 +31,6 @@ $npm install -g appium
 
 $appium --version
 3.2.1
-
 ```
 
 Check drivers list
@@ -56,6 +55,11 @@ $appium driver install uiautomator2
 $appium driver list
 ```
 
+Check appium configurations for UIAutomator
+```
+$appium driver doctor uiautomator2
+```
+
 
 Start Appium server
 ```
@@ -65,3 +69,7 @@ or
 
 $appium --allow-insecure=uiautomator2:adb_shell
 ```
+
+## Step 3 :: Install Appium Inspector
+* [Appium Inspector](https://appium.github.io/appium-inspector/latest/)
+* [Download](https://github.com/appium/appium-inspector/releases)
