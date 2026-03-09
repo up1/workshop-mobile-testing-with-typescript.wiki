@@ -77,3 +77,13 @@ $appium --allow-insecure=uiautomator2:adb_shell
   * Connect to app
   * Inspect elements
   * Record test script
+
+Configuration with package name
+```
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:appPackage": "com.example.ui",
+  "appium:deviceName": "emulator-5554"
+}
+```
