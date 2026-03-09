@@ -2,6 +2,7 @@
 * [Android Studio](https://developer.android.com/studio)
   * ANDROID_HOME and JAVA_HOME
 * [Appium](https://github.com/appium/appium)
+  * [Migrate v2 to V3](https://appium.io/docs/en/latest/guides/migrating-2-to-3/)
 
 
 ## Step 1 :: Build APK file from flutter project and install
@@ -28,7 +29,8 @@ $adb install  build/app/outputs/flutter-apk/app-release.apk
 ```
 $npm install -g appium
 
-$appium version
+$appium --version
+3.2.1
 
 ```
 
