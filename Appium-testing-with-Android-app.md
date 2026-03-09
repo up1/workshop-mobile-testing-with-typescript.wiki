@@ -38,14 +38,30 @@ Check drivers list
 * [UIAutomator for Android app](https://appium.io/docs/en/latest/quickstart/uiauto2-driver/)
 ```
 $appium driver list
-✔ Listing available drivers
-- xcuitest@4.35.0 [installed (npm)]
-- flutter@2.9.2 [installed (npm)]
-- uiautomator2@3.10.0 [installed (npm)]
-- espresso@4.0.0 [installed (npm)]
+
+✔ Listing available drivers (rerun with --verbose for more info)
+- uiautomator2 [not installed]
+- xcuitest [not installed]
+- espresso [not installed]
+- mac2 [not installed]
+- windows [not installed]
+- safari [not installed]
+- gecko [not installed]
+- chromium [not installed]
 ```
+
+Install uiautomator2
+```
+$appium driver install uiautomator2
+$appium driver list
+```
+
 
 Start Appium server
 ```
 $appium
+
+or 
+
+$appium --allow-insecure=uiautomator2:adb_shell
 ```
