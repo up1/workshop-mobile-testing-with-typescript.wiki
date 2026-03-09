@@ -73,3 +73,7 @@ $appium --allow-insecure=uiautomator2:adb_shell
 ## Step 3 :: Install Appium Inspector
 * [Appium Inspector](https://appium.github.io/appium-inspector/latest/)
 * [Download](https://github.com/appium/appium-inspector/releases)
+* Features
+  * Connect to app
+  * Inspect elements
+  * Record test script
