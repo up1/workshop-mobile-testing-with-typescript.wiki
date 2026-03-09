@@ -1,6 +1,6 @@
 # Fix errors of Appium 3
 
-## 1. After installed uiautomator2 and xcuitest
+## 1. After installed driver `uiautomator2` and `xcuitest`
 * Cannot load modules xxx
 
 For xcuitest
