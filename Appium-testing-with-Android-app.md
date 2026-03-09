@@ -8,6 +8,12 @@
 ## Step 1 :: Build APK file from flutter project and install
 ```
 $flutter doctor
+
+$flutter devices
+$flutter emulators
+
+$flutter run -d <deviceID>
+
 $flutter build apk
 
 Running Gradle task 'assembleRelease'...                          154.0s
